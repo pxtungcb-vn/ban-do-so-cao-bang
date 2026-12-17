@@ -1,0 +1,1570 @@
+[
+  {
+    "id": 1,
+    "name": "Phường Thục Phán",
+    "area": 100,
+    "pop": 5000,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 56.5729234793983,
+    "y": 56.508577194752775,
+    "leaders": [
+      {
+        "name": "Vũ Đình Quang",
+        "role": "UVBTVTU, Bí thư Đảng uỷ phường Phán",
+        "phone": ""
+      },
+      {
+        "name": "La Thị Vũ Hiền",
+        "role": "Phó Bí thư Thường trực Đảng ủy",
+        "phone": "0977596502"
+      },
+      {
+        "name": "Nguyễn Anh Tuấn",
+        "role": "Phó Bí thư, Chủ tịch UBND",
+        "phone": "0918810983"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 2,
+    "name": "Phường Nùng Trí Cao",
+    "area": 101,
+    "pop": 5100,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 59.777632439502945,
+    "y": 55.095862764883954,
+    "leaders": [
+      {
+        "name": "Nguyễn Ngọc Hà",
+        "role": "TUV, Bí thư Đảng ủy, Chủ tịch HĐND phường",
+        "phone": "0943228688"
+      },
+      {
+        "name": "Nguyễn Thị Huệ Chi",
+        "role": "Phó Bí thư Thường trực Đảng ủy",
+        "phone": "0982228969"
+      },
+      {
+        "name": "Hoàng Hùng Vĩ",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND phường",
+        "phone": "0914595779"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 3,
+    "name": "Phường Tân Giang",
+    "area": 102,
+    "pop": 5200,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 61.15107913669065,
+    "y": 62.56306760847629,
+    "leaders": [
+      {
+        "name": "Nguyễn Quốc Trung",
+        "role": "TUV, Bí thư Đảng uỷ phường Tân Giang",
+        "phone": ""
+      },
+      {
+        "name": "Nguyễn Việt Hưng",
+        "role": "Phó Bí thư Thường trực Đảng ủy, Chủ tịch HĐND phường Tân Giang",
+        "phone": "0912130138"
+      },
+      {
+        "name": "Nguyễn Minh Châu",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND phường Tân Giang",
+        "phone": "0915118163"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 4,
+    "name": "Xã Quảng Lâm",
+    "area": 103,
+    "pop": 5300,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 8.829300196206672,
+    "y": 39.858728557013116,
+    "leaders": [
+      {
+        "name": "Nguyễn Duy Chinh",
+        "role": "Bí thư Đảng ủy, kiêm Chủ tịch HĐND xã",
+        "phone": "0984839007"
+      },
+      {
+        "name": "Vũ Mạnh Đức",
+        "role": "Phó Bí Thư Đảng ủy",
+        "phone": "0946512557"
+      },
+      {
+        "name": "Hoàng Văn Thanh",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0912109588"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 5,
+    "name": "Xã Nam Quang",
+    "area": 104,
+    "pop": 5400,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 13.080444735120993,
+    "y": 35.51967709384461,
+    "leaders": [
+      {
+        "name": "Hoàng Văn Khánh",
+        "role": "Bí thư Đảng uỷ kiêm Chủ tịch HĐND xã",
+        "phone": "0948666423"
+      },
+      {
+        "name": "Nông Ích Cầu",
+        "role": "Phó Bí thư Thường trực Đảng ủy",
+        "phone": "0978347391"
+      },
+      {
+        "name": "Nguyễn Ngọc Chánh",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0948178648"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 6,
+    "name": "Xã Lý Bôn",
+    "area": 105,
+    "pop": 5500,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 21.321124918247218,
+    "y": 34.914228052472254,
+    "leaders": [
+      {
+        "name": "Nông Văn Phong",
+        "role": "Bí thư Đảng uỷ kiêm Chủ tịch HĐND xã",
+        "phone": "0834179798"
+      },
+      {
+        "name": "Lãnh Văn Thực",
+        "role": "Phó Bí thư Thường trực Đảng uỷ xã Lý Bôn",
+        "phone": "0983728119"
+      },
+      {
+        "name": "Dương Thị Thuyên",
+        "role": "Phó Bí thư Đảng uỷ, Chủ tịch UBND xã Lý Bôn",
+        "phone": "0948251024"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 7,
+    "name": "Xã Bảo Lâm",
+    "area": 106,
+    "pop": 5600,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 19.62066710268149,
+    "y": 43.18869828456105,
+    "leaders": [
+      {
+        "name": "Chu Đức Quang",
+        "role": "TUV, Bí thư Đảng ủy kiêm Chủ tịch HĐND xã",
+        "phone": "0983616548"
+      },
+      {
+        "name": "Ban Thanh Tùng",
+        "role": "Phó Bí thư Thường trực Đảng ủy",
+        "phone": "0912603475"
+      },
+      {
+        "name": "Ma Thế Trung",
+        "role": "Phó Bí thư Đảng uỷ, Chủ tịch UBND xã Bảo Lâm",
+        "phone": "0888637688"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 8,
+    "name": "Xã Yên Thổ",
+    "area": 107,
+    "pop": 5700,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 18.639633747547414,
+    "y": 52.472250252270435,
+    "leaders": [
+      {
+        "name": "Đàm Văn Hữu",
+        "role": "Bí thư Đảng uỷ kiêm Chủ tịch HĐND xã",
+        "phone": "0979226762"
+      },
+      {
+        "name": "Chu Đức Khanh",
+        "role": "Phó bí thư Thường trực Đảng ủy",
+        "phone": "0988825273"
+      },
+      {
+        "name": "Đặng Văn Bận",
+        "role": "Phó bí thư, Chủ tịch Ủy ban nhân dân xã",
+        "phone": "0912701882"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 9,
+    "name": "Xã Sơn Lộ",
+    "area": 108,
+    "pop": 5800,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 28.973185088293,
+    "y": 51.26135216952573,
+    "leaders": [
+      {
+        "name": "Đỗ Ngọc Linh",
+        "role": "Bí thư Đảng uỷ, Chủ tịch HĐND xã",
+        "phone": "0912594865"
+      },
+      {
+        "name": "Đàm Văn Thắng",
+        "role": "Phó Bí thư Thường trực Đảng ủy",
+        "phone": "0915159195"
+      },
+      {
+        "name": "Hoàng Quang Trung",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0982049569"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 10,
+    "name": "Xã Hưng Đạo",
+    "area": 109,
+    "pop": 5900,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 27.468933943754088,
+    "y": 43.390514631685164,
+    "leaders": [
+      {
+        "name": "Mông Minh Giang",
+        "role": "Bí thư Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0945536288"
+      },
+      {
+        "name": "Dương Minh Chiến",
+        "role": "Phó Bí thư Thường trực Đảng ủy",
+        "phone": "0899856599"
+      },
+      {
+        "name": "Lý Triệu Tuấn",
+        "role": "Phó Bí thư, Chủ tịch UBND",
+        "phone": ""
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 11,
+    "name": "Xã Bảo Lạc",
+    "area": 110,
+    "pop": 6000,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 23.871811641595812,
+    "y": 31.58425832492432,
+    "leaders": [
+      {
+        "name": "Triệu Thị Kiều Dung",
+        "role": "Bí thư Đảng uỷ xã",
+        "phone": ""
+      },
+      {
+        "name": "Hồ Đình Toàn",
+        "role": "Phó Bí thư, Chủ tịch HĐND",
+        "phone": "0912870611"
+      },
+      {
+        "name": "Quan Hồng Lam",
+        "role": "Phó Bí thư, Chủ tịch UBND",
+        "phone": "0984471053"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 12,
+    "name": "Xã Cốc Pàng",
+    "area": 111,
+    "pop": 6100,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 22.040549378678875,
+    "y": 24.117053481331986,
+    "leaders": [
+      {
+        "name": "Hà Ngô Tuấn",
+        "role": "Bí thư Đảng uỷ",
+        "phone": "0916175966"
+      },
+      {
+        "name": "Mông Ánh Hồng",
+        "role": "Phó Bí thư thường trực",
+        "phone": ""
+      },
+      {
+        "name": "Nguyễn Hồng Dương",
+        "role": "Phó Bí thư, Chủ tịch UBND xã",
+        "phone": ""
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 13,
+    "name": "Xã Cô Ba",
+    "area": 112,
+    "pop": 6200,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 29.496402877697843,
+    "y": 26.13521695257316,
+    "leaders": [
+      {
+        "name": "Lãnh Thị Mai",
+        "role": "Bí thư Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0976021869"
+      },
+      {
+        "name": "Hà Thị Thanh Hải",
+        "role": "Phó Bí thư Đảng ủy",
+        "phone": "0833630446"
+      },
+      {
+        "name": "Ma Thế Hiếu",
+        "role": "Phó Bí thư, Chủ tịch UBND",
+        "phone": "0833584888"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 14,
+    "name": "Xã Khánh Xuân",
+    "area": 113,
+    "pop": 6300,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 31.06605624591236,
+    "y": 34.3087790110999,
+    "leaders": [
+      {
+        "name": "Tô Thị Kiều",
+        "role": "Bí thư Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0816823798"
+      },
+      {
+        "name": "Nội Thu Oanh",
+        "role": "Phó Bí Thư Thường trực Đảng ủy",
+        "phone": "0364944028"
+      },
+      {
+        "name": "Tô Đức Bình",
+        "role": "Phó Bí thư, Chủ tịch UBND xã",
+        "phone": "0368021888"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 15,
+    "name": "Xã Xuân Trường",
+    "area": 114,
+    "pop": 6400,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 36.36363636363637,
+    "y": 38.042381432896065,
+    "leaders": [
+      {
+        "name": "Nông Hữu Quyết",
+        "role": "Bí thư Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0969553388"
+      },
+      {
+        "name": "Thẩm Thanh Hải",
+        "role": "Phó Bí thư Thường trực Đảng uỷ",
+        "phone": ""
+      },
+      {
+        "name": "Triệu Thị Ngọc Thu",
+        "role": "Phó bí thư Đảng ủy - Chủ tịch UBND xã",
+        "phone": "0385952882"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 16,
+    "name": "Xã Huy Giáp",
+    "area": 115,
+    "pop": 6500,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 33.878351863963374,
+    "y": 47.62865792129162,
+    "leaders": [
+      {
+        "name": "Nông Minh Tân",
+        "role": "Bí thư Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0917367075"
+      },
+      {
+        "name": "Quan Văn Long",
+        "role": "Phó bí thư thường trực Đảng ủy",
+        "phone": "0866083166"
+      },
+      {
+        "name": "Đàm Văn Bình",
+        "role": "Phó bí thư Đảng ủy - Chủ tịch UBND xã",
+        "phone": "0912969144"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 17,
+    "name": "Xã Ca Thành",
+    "area": 116,
+    "pop": 6600,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 37.73708306082407,
+    "y": 52.67406659939455,
+    "leaders": [
+      {
+        "name": "Nông Văn Tuệ",
+        "role": "Bí thư Đảng uỷ",
+        "phone": "0977559448"
+      },
+      {
+        "name": "Dương Thị Hiền",
+        "role": "Phó Bí thư Thường trực Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0972087359"
+      },
+      {
+        "name": "Hà Hữu Thìn",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0973362896"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 18,
+    "name": "Xã Phan Thanh",
+    "area": 117,
+    "pop": 6700,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 34.40156965336821,
+    "y": 64.27850655903129,
+    "leaders": [
+      {
+        "name": "Phan Đức Huỳnh",
+        "role": "Bí thư Đảng uỷ",
+        "phone": "0904040045"
+      },
+      {
+        "name": "Bế Thanh Đạt",
+        "role": "Phó Bí thư, Chủ tịch HĐND xã",
+        "phone": "0984565886"
+      },
+      {
+        "name": "Đinh Đức Anh",
+        "role": "Phó Bí thư , Chủ tịch UBND xã",
+        "phone": "0983918889"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 19,
+    "name": "Xã Thành Công",
+    "area": 118,
+    "pop": 6800,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 40.8109875735775,
+    "y": 67.10393541876893,
+    "leaders": [
+      {
+        "name": "Tô Thị Trang",
+        "role": "Bí thư Đảng uỷ xã",
+        "phone": ""
+      },
+      {
+        "name": "Hà Văn Khoa",
+        "role": "Phó Bí thư Thường trực Đảng ủy",
+        "phone": "0838813638"
+      },
+      {
+        "name": "Hoàng Kim Phượng",
+        "role": "Phó Bí thư, Chủ tịch Ủy ban nhân dân xã",
+        "phone": "0839859929"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 20,
+    "name": "Xã Tam Kim",
+    "area": 119,
+    "pop": 6900,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 49.31327665140615,
+    "y": 66.49848637739657,
+    "leaders": [
+      {
+        "name": "Mã Văn Vịnh",
+        "role": "Bí thư Đảng uỷ",
+        "phone": "0915529558"
+      },
+      {
+        "name": "Nông Thị Bích Thủy",
+        "role": "Phó Bí thư TT Đảng ủy, Chủ tịch HĐND xã",
+        "phone": ""
+      },
+      {
+        "name": "Bàn Thị Thương",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0917161266"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 21,
+    "name": "Xã Nguyên Bình",
+    "area": 120,
+    "pop": 7000,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 44.931327665140614,
+    "y": 57.71947527749748,
+    "leaders": [
+      {
+        "name": "Bàn Quý Sơn",
+        "role": "Bí thư Đảng uỷ xã",
+        "phone": ""
+      },
+      {
+        "name": "Vũ Thị Hà",
+        "role": "Phó Bí thư Thường trực Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0961017668"
+      },
+      {
+        "name": "Hoàng Thị Hòa",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0948974098"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 22,
+    "name": "Xã Tĩnh Túc",
+    "area": 121,
+    "pop": 7100,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 40.54937867887508,
+    "y": 56.10494450050454,
+    "leaders": [
+      {
+        "name": "Hà Thị Ngọc The",
+        "role": "Bí thư Đảng uỷ, Chủ tịch HĐND xã",
+        "phone": "0973513298"
+      },
+      {
+        "name": "Phạm Ngọc Sơn",
+        "role": "Phó Bí thư Thường trực Đảng ủy",
+        "phone": "0977677800"
+      },
+      {
+        "name": "Hà Văn Hữu",
+        "role": "Phó Bí thư - Chủ tịch UBND xã",
+        "phone": "0972112666"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 23,
+    "name": "Xã Minh Tâm",
+    "area": 122,
+    "pop": 7200,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 50.81752779594506,
+    "y": 55.60040363269425,
+    "leaders": [
+      {
+        "name": "Dương Hiển Hòa",
+        "role": "Bí thư Đảng uỷ xã Minh Tâm",
+        "phone": ""
+      },
+      {
+        "name": "Nông Thị Hà",
+        "role": "Phó Bí thư Thường trực Đảng ủy, Chủ tịch HĐND xã Minh Tâm",
+        "phone": "0815811715"
+      },
+      {
+        "name": "Ngân Văn Kiện",
+        "role": "Phó Bí thư Thường trực Đảng ủy, Chủ tịch UBND xã Minh Tâm",
+        "phone": "0987028123"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 24,
+    "name": "Xã Thanh Long",
+    "area": 123,
+    "pop": 7300,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 41.53041203400916,
+    "y": 47.32593340060545,
+    "leaders": [
+      {
+        "name": "Nông Thế Hùng",
+        "role": "Bí thư Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0834858336"
+      },
+      {
+        "name": "Lãnh Văn Dàu",
+        "role": "Phó Bí thư Thường trực Đảng uỷ xã Thanh Long",
+        "phone": "0984175485"
+      },
+      {
+        "name": "Dương Văn Thịnh",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0961191668"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 25,
+    "name": "Xã Cần Yên",
+    "area": 124,
+    "pop": 7400,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 43.03466317854807,
+    "y": 38.54692230070636,
+    "leaders": [
+      {
+        "name": "Tô Phương Chi",
+        "role": "Bí thư Đảng uỷ, Chủ tịch HĐND xã",
+        "phone": "0945825484"
+      },
+      {
+        "name": "Nông Văn Nhất",
+        "role": "Phó Bí thư Thường trực",
+        "phone": "0852784311"
+      },
+      {
+        "name": "Triệu Thị Hoa",
+        "role": "Phó Bí thư, Chủ tịch UBND xã Cần Yên",
+        "phone": "0946514225"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 26,
+    "name": "Xã Thông Nông",
+    "area": 125,
+    "pop": 7500,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 46.82799215173316,
+    "y": 45.10595358224016,
+    "leaders": [
+      {
+        "name": "Lý Văn Chiến",
+        "role": "Bí thư Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0835188688"
+      },
+      {
+        "name": "Nông Thị Hiên",
+        "role": "Phó Bí thư Thường trực Đảng ủy",
+        "phone": "0838080199"
+      },
+      {
+        "name": "Nguyễn Quốc Hưng",
+        "role": "Phó bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0962905199"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 27,
+    "name": "Xã Trường Hà",
+    "area": 126,
+    "pop": 7600,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 47.743623283191624,
+    "y": 37.73965691220989,
+    "leaders": [
+      {
+        "name": "Nguyễn Thị Ánh Hồng",
+        "role": "TUV, Bí thư Đảng uỷ xã Trường Hà",
+        "phone": ""
+      },
+      {
+        "name": "Lưu Trọng Hính",
+        "role": "Phó Bí thư Thường trực Đảng ủy, Chủ tịch Hội đồng nhân dân xã Trường Hà",
+        "phone": "0987878388"
+      },
+      {
+        "name": "Linh Thanh Tuyền",
+        "role": "Phó Bí thư, Chủ tịch Ủy ban nhân dân xã Trường Hà",
+        "phone": "0398567888"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 28,
+    "name": "Xã Hà Quảng",
+    "area": 127,
+    "pop": 7700,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 54.67625899280576,
+    "y": 40.96871846619577,
+    "leaders": [
+      {
+        "name": "Trần Thị Hằng",
+        "role": "Bí thư Đảng uỷ",
+        "phone": "0972212649"
+      },
+      {
+        "name": "Triệu Thị Diễn",
+        "role": "Phó Bí thư Thường trực Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0947057116"
+      },
+      {
+        "name": "Nông Chí Kiên",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0983195048"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 29,
+    "name": "Xã Lũng Nặm",
+    "area": 128,
+    "pop": 7800,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 51.929365598430344,
+    "y": 34.20787083753784,
+    "leaders": [
+      {
+        "name": "Bế Văn Bưu",
+        "role": "Bí thư Đảng ủy",
+        "phone": "0986821134"
+      },
+      {
+        "name": "Nông Văn Thuận",
+        "role": "Phó Bí thư Thường trực Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0975427999"
+      },
+      {
+        "name": "Nông Trung Trực",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch Ủy ban nhân dân xã",
+        "phone": "0984284171"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 30,
+    "name": "Xã Tổng Cọt",
+    "area": 129,
+    "pop": 7900,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 56.89993459777632,
+    "y": 30.877901109989907,
+    "leaders": [
+      {
+        "name": "Nông Thị Hằng",
+        "role": "Bí thư Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0912377235"
+      },
+      {
+        "name": "Nông Đức Quang",
+        "role": "Phó Bí thư TT Đảng ủy xã",
+        "phone": "0943666005"
+      },
+      {
+        "name": "Hoàng Trung Dũng",
+        "role": "Phó Bí thư, Chủ tịch UBND xã",
+        "phone": "0945303628"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 31,
+    "name": "Xã Nam Tuấn",
+    "area": 130,
+    "pop": 8000,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 52.779594506213215,
+    "y": 49.1422805247225,
+    "leaders": [
+      {
+        "name": "Lục An Khánh",
+        "role": "Bí thư Đảng uỷ, Chủ tịch HĐND xã",
+        "phone": "0912368747"
+      },
+      {
+        "name": "Luân Thị Huyền",
+        "role": "Phó Bí thư Thường trực Đảng ủy xã",
+        "phone": "0919460116"
+      },
+      {
+        "name": "Hoàng Văn Dũng",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0986380732"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 32,
+    "name": "Xã Hòa An",
+    "area": 131,
+    "pop": 8100,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 58.862001308044476,
+    "y": 48.435923309788095,
+    "leaders": [
+      {
+        "name": "Đàm Thanh Hưởng",
+        "role": "Bí thư Đảng uỷ",
+        "phone": "0913016568"
+      },
+      {
+        "name": "Lê Đỗ Thanh",
+        "role": "Phó Bí thư Thường trực Đảng ủy xã Hòa An",
+        "phone": "0914239739"
+      },
+      {
+        "name": "Đàm Thế Trang",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã Hòa An",
+        "phone": "0949074115"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 33,
+    "name": "Xã Bạch Đằng",
+    "area": 132,
+    "pop": 8200,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 56.44211903204709,
+    "y": 67.6084762865792,
+    "leaders": [
+      {
+        "name": "Dương Thuỷ Tiên",
+        "role": "Bí thư Đảng uỷ, Chủ tịch HĐND xã",
+        "phone": "0913279111"
+      },
+      {
+        "name": "Hứa Minh Thụ",
+        "role": "Phó bí thư Thường trực Đảng ủy xã",
+        "phone": "0918598886"
+      },
+      {
+        "name": "Lý Minh Sơn",
+        "role": "Phó bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0912141343"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 34,
+    "name": "Xã Nguyễn Huệ",
+    "area": 133,
+    "pop": 8300,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 64.09417920209287,
+    "y": 56.609485368314836,
+    "leaders": [
+      {
+        "name": "Đàm Thu Hằng",
+        "role": "Bí thư Đảng uỷ xã Nguyễn Huệ",
+        "phone": ""
+      },
+      {
+        "name": "Lê Thị Thủy",
+        "role": "Phó Bí thư Thường trực Đảng ủy",
+        "phone": "0947478638"
+      },
+      {
+        "name": "Hầu Văn Khánh",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0825068418"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 35,
+    "name": "Xã Minh Khai",
+    "area": 134,
+    "pop": 8400,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 57.8155657292348,
+    "y": 76.48839556004037,
+    "leaders": [
+      {
+        "name": "Nông Long Giang",
+        "role": "Bí thư Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0983840145"
+      },
+      {
+        "name": "Đinh Hồng Chương",
+        "role": "Phó Bí thư Thường Trực Đảng ủy",
+        "phone": "0816658581"
+      },
+      {
+        "name": "Vũ Đức Thiện",
+        "role": "Phó Bí thư ĐU, Chủ tịch UBND xã",
+        "phone": "0869804886"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 36,
+    "name": "Xã Canh Tân",
+    "area": 135,
+    "pop": 8500,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 62.066710268149116,
+    "y": 71.54389505549949,
+    "leaders": [
+      {
+        "name": "Nông Trung Hiếu",
+        "role": "Bí thư Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0989334289"
+      },
+      {
+        "name": "Nguyễn Thị Hường",
+        "role": "Phó Bí thư Thường trực Đảng ủy",
+        "phone": "0904500288"
+      },
+      {
+        "name": "Triệu Ngọc Luân",
+        "role": "Phó Bí thư, Chủ tịch UBND xã",
+        "phone": "0985910137"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 37,
+    "name": "Xã Kim Đồng",
+    "area": 136,
+    "pop": 8600,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 66.18705035971223,
+    "y": 70.83753784056509,
+    "leaders": [
+      {
+        "name": "Nông Anh Văn",
+        "role": "Bí thư Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0948973999"
+      },
+      {
+        "name": "Đinh Xuân Lễ",
+        "role": "Phó Bí thư Thường trực Đảng ủy xã",
+        "phone": "0915580668"
+      },
+      {
+        "name": "Nông Thị Chuyền",
+        "role": "Phó Bí thư, Chủ tịch UBND xã",
+        "phone": "0986262139"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 38,
+    "name": "Xã Thạch An",
+    "area": 137,
+    "pop": 8700,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 71.48463047743623,
+    "y": 73.05751765893037,
+    "leaders": [
+      {
+        "name": "Nông Đức Thuận",
+        "role": "Bí thư Đảng ủy, Chủ tịch HĐND xã xã",
+        "phone": "0985854502"
+      },
+      {
+        "name": "Lương Văn Hưng",
+        "role": "Phó Bí thư Thường trực Đảng uỷ xã",
+        "phone": "0972358486"
+      },
+      {
+        "name": "Đinh Thị Thu Hiền",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0989892839"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 39,
+    "name": "Xã Đông Khê",
+    "area": 138,
+    "pop": 8800,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 69.06474820143885,
+    "y": 85.77194752774975,
+    "leaders": [
+      {
+        "name": "Triệu Văn Thực",
+        "role": "Bí thư Đảng uỷ xã",
+        "phone": ""
+      },
+      {
+        "name": "Nguyễn Thị Thu Phương",
+        "role": "Phó Bí thư thường trực Đảng ủy xã",
+        "phone": "0988186259"
+      },
+      {
+        "name": "Vũ Thế Cương",
+        "role": "Phó bí thư, Chủ tịch UBND xã",
+        "phone": "0983856773"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 40,
+    "name": "Xã Đức Long",
+    "area": 139,
+    "pop": 8900,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 75.40876389797253,
+    "y": 78.80928355196771,
+    "leaders": [
+      {
+        "name": "Nông Tiến Quỳnh",
+        "role": "Bí thư Đảng ủy, Chủ tịch HĐND xã xã",
+        "phone": "0982849141"
+      },
+      {
+        "name": "Đinh Thị Duyên",
+        "role": "Phó Bí thư thường trực ĐU",
+        "phone": "0988183938"
+      },
+      {
+        "name": "Nông Văn Lương",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0917898286"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 41,
+    "name": "Xã Phục Hòa",
+    "area": 140,
+    "pop": 9000,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 78.35186396337475,
+    "y": 71.54389505549949,
+    "leaders": [
+      {
+        "name": "Nông Minh Thắng",
+        "role": "TUV, Bí thư Đảng uỷ",
+        "phone": "0912060929"
+      },
+      {
+        "name": "Đàm Đình Đạo",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0985335190"
+      },
+      {
+        "name": "Bế Văn Phùng",
+        "role": "Chủ tịch HĐND xã",
+        "phone": "0975070900"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 42,
+    "name": "Xã Bế Văn Đàn",
+    "area": 141,
+    "pop": 9100,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 77.17462393721387,
+    "y": 65.59031281533805,
+    "leaders": [
+      {
+        "name": "Hoàng Huy Hiệp",
+        "role": "Bí thư Đảng ủy xã",
+        "phone": "0918624888"
+      },
+      {
+        "name": "Hoàng Ích Nam",
+        "role": "Phó Bí thư Thường trực - Chủ tịch HĐND xã",
+        "phone": "0915921306"
+      },
+      {
+        "name": "Nông Văn Thủy",
+        "role": "Phó Bí thư Chủ tịch UBND xã",
+        "phone": "0916610585"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 43,
+    "name": "Xã Độc Lập",
+    "area": 142,
+    "pop": 9200,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 75.0163505559189,
+    "y": 53.58224016145308,
+    "leaders": [
+      {
+        "name": "Phan Văn Dựng",
+        "role": "Bí thư Đảng ủy xã",
+        "phone": "0948099606"
+      },
+      {
+        "name": "Triệu Xuân Nho",
+        "role": "Phó Bí thư Thường trực Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0912612869"
+      },
+      {
+        "name": "Trần Văn Sinh",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0913389800"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 44,
+    "name": "Xã Quảng Uyên",
+    "area": 143,
+    "pop": 9300,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 69.06474820143885,
+    "y": 53.2795156407669,
+    "leaders": [
+      {
+        "name": "Nông Thị Trường",
+        "role": "Bí thư Đảng ủy",
+        "phone": "0982247045"
+      },
+      {
+        "name": "Đinh Sơn Quyết",
+        "role": "Phó bí thư thường trực Đảng ủy",
+        "phone": "0948942111"
+      },
+      {
+        "name": "Hoàng Thị Hiếu",
+        "role": "Phó bí thư, Chủ tịch UBND xã",
+        "phone": "0988399301"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 45,
+    "name": "Xã Hạnh Phúc",
+    "area": 144,
+    "pop": 9400,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 70.63440156965338,
+    "y": 62.96670030272452,
+    "leaders": [
+      {
+        "name": "Đàm Minh Thi",
+        "role": "Bí thư Đảng uỷ, Chủ tịch HĐND xã",
+        "phone": "0387088368"
+      },
+      {
+        "name": "Hoàng Văn Quyết",
+        "role": "Phó Bí thư Thường trực Đảng ủy",
+        "phone": "0919649888"
+      },
+      {
+        "name": "Phan Hà Minh",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0988836525"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 46,
+    "name": "Xã Quang Hán",
+    "area": 145,
+    "pop": 9500,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 61.47809025506867,
+    "y": 41.77598385469223,
+    "leaders": [
+      {
+        "name": "Hà Minh Hải",
+        "role": "Bí thư Đảng ủy",
+        "phone": "0919088960"
+      },
+      {
+        "name": "Lục Thị Tuyên",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã Quang Hán",
+        "phone": "0387987104"
+      },
+      {
+        "name": "Bế Hải Long",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã Quang Hán",
+        "phone": "0949390581"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 47,
+    "name": "Xã Trà Lĩnh",
+    "area": 146,
+    "pop": 9600,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 64.74820143884892,
+    "y": 48.73864783047427,
+    "leaders": [
+      {
+        "name": "Triệu Đình Dũng",
+        "role": "Bí thư Đảng uỷ xã",
+        "phone": ""
+      },
+      {
+        "name": "Thang Văn An",
+        "role": "Phó Bí thư Thường trực Đảng uỷ xã",
+        "phone": ""
+      },
+      {
+        "name": "Hoàng Văn Đông",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0948170270"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 48,
+    "name": "Xã Quang Trung",
+    "area": 147,
+    "pop": 9700,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 69.06474820143885,
+    "y": 41.17053481331988,
+    "leaders": [
+      {
+        "name": "Đàm Văn Tập",
+        "role": "Bí thư đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0983982981"
+      },
+      {
+        "name": "Ngô Thị Bình",
+        "role": "Phó Bí thư Thường trực Đảng uỷ",
+        "phone": "0945600568"
+      },
+      {
+        "name": "Mạc Quốc Huy",
+        "role": "Phó Bí Đảng uỷ, Chủ tịch UBND xã",
+        "phone": "0986532177"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 49,
+    "name": "Xã Đoài Dương",
+    "area": 148,
+    "pop": 9800,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 76.97841726618705,
+    "y": 49.94954591321898,
+    "leaders": [
+      {
+        "name": "Trần Công Huân",
+        "role": "Bí thư Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0912764800"
+      },
+      {
+        "name": "Ngân Thị Lâm",
+        "role": "Phó Bí thư Thường trực Đảng uỷ xã",
+        "phone": "0822374060"
+      },
+      {
+        "name": "Trần Văn Thành",
+        "role": "Phó Bí thư Đảng uỷ, Chủ tịch UBND xã",
+        "phone": "0916688930"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 50,
+    "name": "Xã Trùng Khánh",
+    "area": 149,
+    "pop": 9900,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 74.68933943754088,
+    "y": 40.56508577194753,
+    "leaders": [
+      {
+        "name": "Ma Kiên Ngọc",
+        "role": "Bí thư Đảng uỷ",
+        "phone": "0988621299"
+      },
+      {
+        "name": "Hoàng Thanh Phong",
+        "role": "Phó Bí thư Thường trực Đảng ủy, Chủ tịch HĐND xã",
+        "phone": "0949068648"
+      },
+      {
+        "name": "Đinh Mạnh Thắng",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã Trùng Khánh",
+        "phone": "0986897499"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 51,
+    "name": "Xã Đàm Thủy",
+    "area": 150,
+    "pop": 10000,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 85.02289077828647,
+    "y": 43.390514631685164,
+    "leaders": [
+      {
+        "name": "Vũ Anh Tuấn",
+        "role": "TUV, Bí thư Đảng ủy",
+        "phone": "0989798666"
+      },
+      {
+        "name": "Hoàng Thị Lập",
+        "role": "Phó Bí thư thường trực Đảng ủy",
+        "phone": ""
+      },
+      {
+        "name": "Đặng Lê Nam",
+        "role": "Phó Bí thư, Chủ tịch UBND xã",
+        "phone": "0948114982"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 52,
+    "name": "Xã Đình Phong",
+    "area": 151,
+    "pop": 10100,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 78.09025506867233,
+    "y": 36.32694248234107,
+    "leaders": [
+      {
+        "name": "Đàm Văn Vũ",
+        "role": "Bí thư Đảng ủy",
+        "phone": "0945489888"
+      },
+      {
+        "name": "Hoàng Văn Tâm",
+        "role": "Phó Bí thư Thường trực Đảng ủy, Chủ tịch HĐND xã Đình Phong",
+        "phone": "0941021773"
+      },
+      {
+        "name": "Phương Đức Thiện",
+        "role": "Phó Bí thư Đảng uỷ, Chủ tịch UBND xã",
+        "phone": "0977677399"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 53,
+    "name": "Xã Lý Quốc",
+    "area": 152,
+    "pop": 10200,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 89.14323086984957,
+    "y": 47.124117053481335,
+    "leaders": [
+      {
+        "name": "Nông Quốc Tuấn",
+        "role": "Bí thư Đảng ủy - Chủ tịch HĐND xã",
+        "phone": "0912929584"
+      },
+      {
+        "name": "Cao Xuân Hưng",
+        "role": "Phó Bí thư Thường trực Đảng ủy",
+        "phone": "0984585269"
+      },
+      {
+        "name": "Linh Phú Cường",
+        "role": "Phó Bí thư - Chủ tịch UBND xã",
+        "phone": "0941326831"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 54,
+    "name": "Xã Hạ Lang",
+    "area": 153,
+    "pop": 10300,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 85.87311968606932,
+    "y": 63.06760847628657,
+    "leaders": [
+      {
+        "name": "Triệu Thanh Dung",
+        "role": "TUV, Bí thư Đảng uỷ xã Hạ Lang",
+        "phone": ""
+      },
+      {
+        "name": "Nguyễn Minh Tuyền",
+        "role": "Phó Bí thư Thường trực Đảng ủy, Chủ tịch HĐND xã",
+        "phone": ""
+      },
+      {
+        "name": "Hoàng Thanh Sơn",
+        "role": "Phó Bí thư, Chủ tịch UBND xã",
+        "phone": "0914544569"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 55,
+    "name": "Xã Vinh Quý",
+    "area": 154,
+    "pop": 10400,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 82.21059516023544,
+    "y": 56.81130171543896,
+    "leaders": [
+      {
+        "name": "Hà Kim Huấn",
+        "role": "Bí thư Đảng uỷ, Chủ tịch HĐND xã xã",
+        "phone": "0983523998"
+      },
+      {
+        "name": "Nông Văn Thông",
+        "role": "Phó Bí thư Thường Đảng ủy",
+        "phone": "0975033566"
+      },
+      {
+        "name": "Mã Thị Độ",
+        "role": "Phó Bí thư Đảng ủy Chủ tịch UBND xã",
+        "phone": "0382497277"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  },
+  {
+    "id": 56,
+    "name": "Xã Quang Long",
+    "area": 155,
+    "pop": 10500,
+    "merge": "Chưa đối chiếu nguồn: tệp Excel lãnh đạo không có thông tin sáp nhập.",
+    "x": 87.96599084368869,
+    "y": 53.884964682139255,
+    "leaders": [
+      {
+        "name": "Mã Văn Tiến",
+        "role": "Bí thư Đảng uỷ xã",
+        "phone": "0978347159"
+      },
+      {
+        "name": "Hà Thị Cảnh",
+        "role": "Phó Bí thư TT Đảng uỷ, Chủ tịch HĐND xã",
+        "phone": "0828484686"
+      },
+      {
+        "name": "Hoàng Văn Tiến",
+        "role": "Phó Bí thư Đảng ủy, Chủ tịch UBND xã",
+        "phone": "0919751226"
+      }
+    ],
+    "dataClass": "approved-public-demo",
+    "leadersSource": "Excel do chủ sở hữu cung cấp và cho phép công khai"
+  }
+]

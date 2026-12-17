@@ -27,3 +27,10 @@ GitHub Pages phục vụ các tệp tĩnh từ nhánh main, thư mục gốc. Fi
 22 tình huống Firestore Emulator đã đạt, gồm vai trò, chặn tự nâng quyền, trường ngoài cấu trúc, người sửa giả mạo, dữ liệu không hợp lệ, ghi không có nhật ký, quyền đọc nhật ký, cấm xóa và nhận thay đổi qua listener. Kiểm tra nhập Excel đạt với mẫu hợp lệ, từ chối công thức và tiêu đề sai. Kiểm tra bố cục 390 px, tìm không dấu, hồ sơ dạng bảng trượt và nút thu phóng. Kiểm thử này không thay thế kiểm tra kéo/chụm hai ngón trên thiết bị iPhone/iPad/Android thực.
 
 Thư viện ExcelJS 4.4.0 dùng theo giấy phép MIT kèm tệp EXCELJS-LICENSE.txt. Firebase SDK được nạp từ CDN chính thức của Google.
+
+
+## Bản demo công khai cập nhật 17/12/2026
+
+Đường dẫn `?demo=1` dùng `public-demo-data.json`: 168 hồ sơ thuộc 56 xã/phường, họ tên và chức vụ từ Excel của chủ sở hữu; 149 số điện thoại và 19 ô trống. Chủ sở hữu đã xác nhận công khai các trường này trên GitHub Pages. Số điện thoại giữ theo nguồn và hỗ trợ liên kết gọi. Không xuất bản tệp Excel gốc. Thông tin hình thành chưa đối chiếu nguồn; diện tích và dân số vẫn giả lập. Nội dung mô tả dữ liệu giả lập ở các phần trên áp dụng cho dữ liệu thử nghiệm Firebase, không áp dụng cho hồ sơ công khai này.
+
+`demo-data.json` vẫn chỉ chứa dữ liệu giả lập để kiểm thử quản trị; bản công khai không được nhập vào Firebase.

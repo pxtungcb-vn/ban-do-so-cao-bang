@@ -9,7 +9,7 @@ export const ready = (async()=>{
  await a.setPersistence(auth,a.browserSessionPersistence);
 })();
 export async function subscribeUnits(onData,onStatus){
- try{await ready;if(!db || new URLSearchParams(location.search).get('demo')==='1'){onData(await(await fetch('./demo-data.json')).json());onStatus('Đang xem dữ liệu mẫu trên thiết bị — không đồng bộ Firebase.');return;}
+ try{await ready;if(!db || new URLSearchParams(location.search).get('demo')==='1'){onData(await(await fetch('./public-demo-data.json')).json());onStatus('Bản demo công khai: hồ sơ lãnh đạo từ Excel đã được chủ sở hữu cho phép công bố. Không đồng bộ Firebase.');return;}
  return sdk.onSnapshot(sdk.query(sdk.collection(db,'units'),sdk.where('dataClass','==','synthetic')),{includeMetadataChanges:true},snapshot=>{
  onData(snapshot.docs.map(d=>d.data()).sort((a,b)=>a.id-b.id));
  onStatus(snapshot.metadata.fromCache?'Đang kết nối — dữ liệu có thể chưa cập nhật.':'Đã đồng bộ trực tuyến • '+new Date().toLocaleTimeString('vi-VN'));
