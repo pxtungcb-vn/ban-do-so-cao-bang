@@ -1,0 +1,8 @@
+const fields=['id','name','area','pop','merge','x','y','leader1','role1','leader2','role2','leader3','role3'];
+export async function readWorkbook(buffer){
+ const book=new ExcelJS.Workbook();await book.xlsx.load(buffer);const sheet=book.worksheets[0];
+ if(!sheet||sheet.rowCount>57)throw Error('Excel phải có một dòng tiêu đề và tối đa 56 dòng dữ liệu.');
+ if(fields.some((key,i)=>sheet.getRow(1).getCell(i+1).value!==key))throw Error('Tiêu đề Excel khác mẫu. Hãy dùng nút Tải mẫu Excel.');
+ const rows=[];sheet.eachRow((row,n)=>{if(n===1)return;const values=fields.map((_,i)=>row.getCell(i+1).value);if(values.some(v=>v!==null&&typeof v==='object'))throw Error('Không nhận công thức, liên kết hoặc ô định dạng phức tạp.');const [id,name,area,pop,merge,x,y,...people]=values;let leaders=[];for(let i=0;i<6;i+=2)if(people[i])leaders.push({name:String(people[i]),role:String(people[i+1]||'')});rows.push({id:Number(id),name:String(name||''),area:Number(area),pop:Number(pop),merge:String(merge||''),x:Number(x),y:Number(y),leaders,dataClass:'synthetic'});});return rows;
+}
+export async function downloadTemplate(){const book=new ExcelJS.Workbook(),sheet=book.addWorksheet('Du lieu gia lap');sheet.addRow(fields);sheet.addRow([1,'Xã thử nghiệm',100,5000,'Giả lập',50,50,'Cán bộ giả lập 01','Chức danh thử nghiệm','','','','']);sheet.columns.forEach(c=>c.width=24);const url=URL.createObjectURL(new Blob([await book.xlsx.writeBuffer()],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}));const a=document.createElement('a');a.href=url;a.download='Mau_nhap_gia_lap.xlsx';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}

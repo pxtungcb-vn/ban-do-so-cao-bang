@@ -1,0 +1,898 @@
+[
+  {
+    "id": 1,
+    "name": "Phường Thục Phán",
+    "area": 100,
+    "pop": 5000,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 56.5729234793983,
+    "y": 56.508577194752775,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 01",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 2,
+    "name": "Phường Nùng Trí Cao",
+    "area": 101,
+    "pop": 5100,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 59.777632439502945,
+    "y": 55.095862764883954,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 02",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 3,
+    "name": "Phường Tân Giang",
+    "area": 102,
+    "pop": 5200,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 61.15107913669065,
+    "y": 62.56306760847629,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 03",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 4,
+    "name": "Xã Quảng Lâm",
+    "area": 103,
+    "pop": 5300,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 8.829300196206672,
+    "y": 39.858728557013116,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 04",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 5,
+    "name": "Xã Nam Quang",
+    "area": 104,
+    "pop": 5400,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 13.080444735120993,
+    "y": 35.51967709384461,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 05",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 6,
+    "name": "Xã Lý Bôn",
+    "area": 105,
+    "pop": 5500,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 21.321124918247218,
+    "y": 34.914228052472254,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 06",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 7,
+    "name": "Xã Bảo Lâm",
+    "area": 106,
+    "pop": 5600,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 19.62066710268149,
+    "y": 43.18869828456105,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 07",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 8,
+    "name": "Xã Yên Thổ",
+    "area": 107,
+    "pop": 5700,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 18.639633747547414,
+    "y": 52.472250252270435,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 08",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 9,
+    "name": "Xã Sơn Lộ",
+    "area": 108,
+    "pop": 5800,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 28.973185088293,
+    "y": 51.26135216952573,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 09",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 10,
+    "name": "Xã Hưng Đạo",
+    "area": 109,
+    "pop": 5900,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 27.468933943754088,
+    "y": 43.390514631685164,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 10",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 11,
+    "name": "Xã Bảo Lạc",
+    "area": 110,
+    "pop": 6000,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 23.871811641595812,
+    "y": 31.58425832492432,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 11",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 12,
+    "name": "Xã Cốc Pàng",
+    "area": 111,
+    "pop": 6100,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 22.040549378678875,
+    "y": 24.117053481331986,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 12",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 13,
+    "name": "Xã Cô Ba",
+    "area": 112,
+    "pop": 6200,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 29.496402877697843,
+    "y": 26.13521695257316,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 13",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 14,
+    "name": "Xã Khánh Xuân",
+    "area": 113,
+    "pop": 6300,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 31.06605624591236,
+    "y": 34.3087790110999,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 14",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 15,
+    "name": "Xã Xuân Trường",
+    "area": 114,
+    "pop": 6400,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 36.36363636363637,
+    "y": 38.042381432896065,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 15",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 16,
+    "name": "Xã Huy Giáp",
+    "area": 115,
+    "pop": 6500,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 33.878351863963374,
+    "y": 47.62865792129162,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 16",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 17,
+    "name": "Xã Ca Thành",
+    "area": 116,
+    "pop": 6600,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 37.73708306082407,
+    "y": 52.67406659939455,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 17",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 18,
+    "name": "Xã Phan Thanh",
+    "area": 117,
+    "pop": 6700,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 34.40156965336821,
+    "y": 64.27850655903129,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 18",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 19,
+    "name": "Xã Thành Công",
+    "area": 118,
+    "pop": 6800,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 40.8109875735775,
+    "y": 67.10393541876893,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 19",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 20,
+    "name": "Xã Tam Kim",
+    "area": 119,
+    "pop": 6900,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 49.31327665140615,
+    "y": 66.49848637739657,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 20",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 21,
+    "name": "Xã Nguyên Bình",
+    "area": 120,
+    "pop": 7000,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 44.931327665140614,
+    "y": 57.71947527749748,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 21",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 22,
+    "name": "Xã Tĩnh Túc",
+    "area": 121,
+    "pop": 7100,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 40.54937867887508,
+    "y": 56.10494450050454,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 22",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 23,
+    "name": "Xã Minh Tâm",
+    "area": 122,
+    "pop": 7200,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 50.81752779594506,
+    "y": 55.60040363269425,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 23",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 24,
+    "name": "Xã Thanh Long",
+    "area": 123,
+    "pop": 7300,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 41.53041203400916,
+    "y": 47.32593340060545,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 24",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 25,
+    "name": "Xã Cần Yên",
+    "area": 124,
+    "pop": 7400,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 43.03466317854807,
+    "y": 38.54692230070636,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 25",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 26,
+    "name": "Xã Thông Nông",
+    "area": 125,
+    "pop": 7500,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 46.82799215173316,
+    "y": 45.10595358224016,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 26",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 27,
+    "name": "Xã Trường Hà",
+    "area": 126,
+    "pop": 7600,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 47.743623283191624,
+    "y": 37.73965691220989,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 27",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 28,
+    "name": "Xã Hà Quảng",
+    "area": 127,
+    "pop": 7700,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 54.67625899280576,
+    "y": 40.96871846619577,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 28",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 29,
+    "name": "Xã Lũng Nặm",
+    "area": 128,
+    "pop": 7800,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 51.929365598430344,
+    "y": 34.20787083753784,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 29",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 30,
+    "name": "Xã Tổng Cọt",
+    "area": 129,
+    "pop": 7900,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 56.89993459777632,
+    "y": 30.877901109989907,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 30",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 31,
+    "name": "Xã Nam Tuấn",
+    "area": 130,
+    "pop": 8000,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 52.779594506213215,
+    "y": 49.1422805247225,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 31",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 32,
+    "name": "Xã Hòa An",
+    "area": 131,
+    "pop": 8100,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 58.862001308044476,
+    "y": 48.435923309788095,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 32",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 33,
+    "name": "Xã Bạch Đằng",
+    "area": 132,
+    "pop": 8200,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 56.44211903204709,
+    "y": 67.6084762865792,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 33",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 34,
+    "name": "Xã Nguyễn Huệ",
+    "area": 133,
+    "pop": 8300,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 64.09417920209287,
+    "y": 56.609485368314836,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 34",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 35,
+    "name": "Xã Minh Khai",
+    "area": 134,
+    "pop": 8400,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 57.8155657292348,
+    "y": 76.48839556004037,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 35",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 36,
+    "name": "Xã Canh Tân",
+    "area": 135,
+    "pop": 8500,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 62.066710268149116,
+    "y": 71.54389505549949,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 36",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 37,
+    "name": "Xã Kim Đồng",
+    "area": 136,
+    "pop": 8600,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 66.18705035971223,
+    "y": 70.83753784056509,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 37",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 38,
+    "name": "Xã Thạch An",
+    "area": 137,
+    "pop": 8700,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 71.48463047743623,
+    "y": 73.05751765893037,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 38",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 39,
+    "name": "Xã Đông Khê",
+    "area": 138,
+    "pop": 8800,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 69.06474820143885,
+    "y": 85.77194752774975,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 39",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 40,
+    "name": "Xã Đức Long",
+    "area": 139,
+    "pop": 8900,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 75.40876389797253,
+    "y": 78.80928355196771,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 40",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 41,
+    "name": "Xã Phục Hòa",
+    "area": 140,
+    "pop": 9000,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 78.35186396337475,
+    "y": 71.54389505549949,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 41",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 42,
+    "name": "Xã Bế Văn Đàn",
+    "area": 141,
+    "pop": 9100,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 77.17462393721387,
+    "y": 65.59031281533805,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 42",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 43,
+    "name": "Xã Độc Lập",
+    "area": 142,
+    "pop": 9200,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 75.0163505559189,
+    "y": 53.58224016145308,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 43",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 44,
+    "name": "Xã Quảng Uyên",
+    "area": 143,
+    "pop": 9300,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 69.06474820143885,
+    "y": 53.2795156407669,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 44",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 45,
+    "name": "Xã Hạnh Phúc",
+    "area": 144,
+    "pop": 9400,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 70.63440156965338,
+    "y": 62.96670030272452,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 45",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 46,
+    "name": "Xã Quang Hán",
+    "area": 145,
+    "pop": 9500,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 61.47809025506867,
+    "y": 41.77598385469223,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 46",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 47,
+    "name": "Xã Trà Lĩnh",
+    "area": 146,
+    "pop": 9600,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 64.74820143884892,
+    "y": 48.73864783047427,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 47",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 48,
+    "name": "Xã Quang Trung",
+    "area": 147,
+    "pop": 9700,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 69.06474820143885,
+    "y": 41.17053481331988,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 48",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 49,
+    "name": "Xã Đoài Dương",
+    "area": 148,
+    "pop": 9800,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 76.97841726618705,
+    "y": 49.94954591321898,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 49",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 50,
+    "name": "Xã Trùng Khánh",
+    "area": 149,
+    "pop": 9900,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 74.68933943754088,
+    "y": 40.56508577194753,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 50",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 51,
+    "name": "Xã Đàm Thủy",
+    "area": 150,
+    "pop": 10000,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 85.02289077828647,
+    "y": 43.390514631685164,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 51",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 52,
+    "name": "Xã Đình Phong",
+    "area": 151,
+    "pop": 10100,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 78.09025506867233,
+    "y": 36.32694248234107,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 52",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 53,
+    "name": "Xã Lý Quốc",
+    "area": 152,
+    "pop": 10200,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 89.14323086984957,
+    "y": 47.124117053481335,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 53",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 54,
+    "name": "Xã Hạ Lang",
+    "area": 153,
+    "pop": 10300,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 85.87311968606932,
+    "y": 63.06760847628657,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 54",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 55,
+    "name": "Xã Vinh Quý",
+    "area": 154,
+    "pop": 10400,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 82.21059516023544,
+    "y": 56.81130171543896,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 55",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  },
+  {
+    "id": 56,
+    "name": "Xã Quang Long",
+    "area": 155,
+    "pop": 10500,
+    "merge": "Thông tin sáp nhập giả lập để kiểm thử",
+    "x": 87.96599084368869,
+    "y": 53.884964682139255,
+    "leaders": [
+      {
+        "name": "Cán bộ giả lập 56",
+        "role": "Chức danh thử nghiệm"
+      }
+    ],
+    "dataClass": "synthetic"
+  }
+]

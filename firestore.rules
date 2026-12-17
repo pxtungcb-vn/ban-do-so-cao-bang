@@ -1,0 +1,45 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function signed(){ return request.auth != null; }
+  function role(){ return get(/databases/$(database)/documents/roles/$(request.auth.uid)).data.role; }
+  function admin(){ return signed() && role() == 'admin'; }
+  function editor(){ return signed() && role() in ['admin','editor']; }
+  function person(p){return p is map && p.keys().hasAll(['name','role']) && p.keys().hasOnly(['name','role']) && p.name is string && p.name.matches('Cán bộ giả lập .*') && p.name.size()<=150 && p.role is string && p.role.size()<=200;}
+  function valid(d,id){
+   return d.keys().hasAll(['id','name','area','pop','merge','x','y','leaders','dataClass','updatedBy','updatedAt','auditId']) && d.keys().hasOnly(['id','name','area','pop','merge','x','y','leaders','dataClass','updatedBy','updatedAt','auditId'])
+   && d.id is int && d.id>=1 && d.id<=56 && id==string(d.id)
+   && d.name is string && d.name.size()>0 && d.name.size()<=150
+   && d.area is number && d.area>0 && d.area<=10000
+   && d.pop is int && d.pop>=0 && d.pop<=10000000
+   && d.merge is string && d.merge.size()<=2000
+   && d.x is number && d.x>=0 && d.x<=100 && d.y is number && d.y>=0 && d.y<=100
+   && d.dataClass=='synthetic' && d.leaders is list && d.leaders.size()<=3
+   && (d.leaders.size()<1 || person(d.leaders[0])) && (d.leaders.size()<2 || person(d.leaders[1])) && (d.leaders.size()<3 || person(d.leaders[2]))
+   && d.updatedBy==request.auth.uid && d.updatedAt==request.time && d.auditId is string && d.auditId.size()==20;
+  }
+  function logged(d,id){let a=getAfter(/databases/$(database)/documents/audit/$(d.auditId)).data;return a.actor==request.auth.uid && a.at==request.time && a.unitId==id && a.after==d;}
+  match /units/{id} {
+   allow read: if editor() || resource.data.dataClass=='synthetic';
+   allow create,update: if editor() && valid(request.resource.data,id) && logged(request.resource.data,id);
+   allow delete: if false;
+  }
+  match /roles/{uid} {
+   allow get: if signed() && (request.auth.uid==uid || admin());
+   allow list: if admin();
+   allow create,update: if admin() && request.auth.uid!=uid && request.resource.data.keys().hasAll(['role','updatedBy','updatedAt']) && request.resource.data.keys().hasOnly(['role','updatedBy','updatedAt']) && request.resource.data.role in ['viewer','editor','admin','disabled'] && request.resource.data.updatedBy==request.auth.uid && request.resource.data.updatedAt==request.time;
+   allow delete: if false;
+  }
+  match /audit/{id} {
+   allow read: if admin();
+   allow create: if editor() && request.resource.data.keys().hasAll(['unitId','actor','at','before','after']) && request.resource.data.keys().hasOnly(['unitId','actor','at','before','after'])
+   && request.resource.data.actor==request.auth.uid && request.resource.data.at==request.time
+   && request.resource.data.unitId is string
+   && getAfter(/databases/$(database)/documents/units/$(request.resource.data.unitId)).data==request.resource.data.after
+   && request.resource.data.after.auditId==id
+   && ((!exists(/databases/$(database)/documents/units/$(request.resource.data.unitId)) && request.resource.data.before==null) || request.resource.data.before==get(/databases/$(database)/documents/units/$(request.resource.data.unitId)).data);
+   allow update,delete: if false;
+  }
+  match /{document=**} {allow read,write: if false;}
+ }
+}
